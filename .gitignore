@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# MySQL data directory (contains live database files)
+mysql-data/
+
+# Env / secrets
+.env
